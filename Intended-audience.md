@@ -1,0 +1,1 @@
+The intended audience will be employers in the IT industry. People interested in any projects I'm working on. Tech enthusiast.
